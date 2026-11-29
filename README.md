@@ -2,7 +2,7 @@
 
 Aquí solo se publica la aplicación para Android. No contiene código fuente.
 
-## [Descargar Sir Edwards Notes 1.0](https://github.com/SirEdwards88/sir-edwards-notes-descargas/releases/download/v1.0.0/SirEdwardsNotes-1.0.0-vc6-rt1.2.0-final-arm64.apk)
+## [Descargar Sir Edwards Notes 1.0](https://github.com/SirEdwards88/sir-edwards-notes-descargas/releases/download/v1.0.0-vc8/SirEdwardsNotes-1.0.0-vc8-rt1.4.0-final-arm64.apk)
 
 Para móviles Android de 64 bits (Android 7 o posterior).
 
@@ -18,5 +18,5 @@ Instala el archivo **encima** de la app que ya tienes (Android mostrará «Actua
 
 ## Comprobar el archivo (opcional)
 
-- Tamaño: 30 827 976 bytes
-- SHA-256: `5d93b2a6c67f9c6553ee61c0b49857dcfc933d8194080a7e28326ca9afb72ac1`
+- Tamaño: 30 961 796 bytes
+- SHA-256: `5dff1f7710bedb033898bcf0b379efadf9eca95c289b63605078eef9ec6390b9`
